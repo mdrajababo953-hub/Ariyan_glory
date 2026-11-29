@@ -4207,7 +4207,7 @@ def _mini_terminal_wizard():
                         stop.set(); return
                 time.sleep(0.3)
 
-    threads = [threading.Thread(target=worker, daemon=True) for _ in range(3)]
+    threads = [threading.Thread(target=worker, daemon=True) for _ in range(1)]
     for t in threads: t.start()
     for t in threads: t.join()
 
